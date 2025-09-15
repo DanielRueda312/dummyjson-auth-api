@@ -1,0 +1,9 @@
+com\example\dummyjsonauthapi\client\DummyJsonClient.class
+com\example\dummyjsonauthapi\dto\LoginRequest.class
+com\example\dummyjsonauthapi\dto\LoginResponse.class
+com\example\dummyjsonauthapi\service\AuthService.class
+com\example\dummyjsonauthapi\dto\UserInfo.class
+com\example\dummyjsonauthapi\entity\LoginLog.class
+com\example\dummyjsonauthapi\repository\LoginLogRepository.class
+com\example\dummyjsonauthapi\DummyjsonAuthApiApplication.class
+com\example\dummyjsonauthapi\controller\AuthController.class
